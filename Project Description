@@ -1,0 +1,121 @@
+Titanic Dataset – Data Cleaning and Exploratory Data Analysis
+
+1. Project Overview
+This project focuses on data cleaning and Exploratory Data Analysis (EDA) using the Titanic passenger dataset.
+The objective is to examine passenger information, identify patterns in survival outcomes, handle missing data, and explore relationships between passenger characteristics and survival rates.
+The analysis was performed using Python in Google Colab.
+
+2. Project Objectives
+The main objectives of this project are:
+- Understand and inspect the Titanic dataset.
+- Identify and handle missing values.
+- Check for duplicate records.
+- Perform exploratory data analysis.
+- Investigate survival patterns based on gender, age, passenger class, ticket fare, and family size.
+- Create visualizations to communicate findings.
+- Examine correlations between numerical variables.
+
+3. Dataset Description
+The dataset contains 891 passenger records and 12 original columns.
+Important variables include:
+ Column                                Description 
+ PassengerId                           Unique passenger identifier 
+ Survived                              Survival status (0 = No, 1 = Yes) 
+ Pclass                                Passenger ticket class 
+ Name                                  Passenger name 
+ Sex                                   Passenger gender 
+ Age                                   Passenger age 
+ SibSp                                 Number of siblings/spouses aboard
+ Parch                                 Number of parents/children aboard 
+ Ticket                                Ticket number 
+ Fare                                  Ticket fare 
+ Cabin                                 Cabin identification 
+ Embarked                              Port of embarkation 
+
+4. Tools and Technologies
+The following tools and Python libraries were used:
+- Python for Programming language.
+- Google Colab for Development environment.
+- Pandas for Data manipulation and cleaning.
+- NumPy for Numerical operations.
+- Matplotlib for Data visualization.
+- Seaborn for  Statistical visualization.
+
+5. Data Cleaning and Preparation
+The dataset was inspected for missing values and duplicate records.
+The following cleaning operations were performed:
+- Missing Age values were replaced with the median age.
+- Missing Embarked values were replaced with the most frequent category (mode).
+- The Cabin column was removed because approximately 77.10% of its values were missing.
+- Duplicate records were checked.
+- The cleaned dataset was validated.
+
+Data Cleaning Results
+ Metric                        Result 
+Original rows                  891 
+Original columns               12 
+Final rows                     891 
+Final columns                  11 
+Remaining missing values       0 
+Duplicate records              0
+
+6. Exploratory Data Analysis
+The following areas were investigated:
+1. Overall passenger survival distribution.
+2. Survival rate by gender.
+3. Survival rate by passenger class.
+4. Survival rate by age group.
+5. Survival rate by ticket fare.
+6. Survival rate by family size.
+Additional analysis included correlation analysis and feature engineering through the creation of FamilySize, AgeGroup, and FareGroup variables.
+
+7. Key Findings
+Overall Survival
+Out of 891 passengers:
+- 342 passengers survived (38.38%).
+- 549 passengers did not survive (61.62%).
+
+Survival by Gender
+- Female survival rate: 74.20%.
+- Male survival rate: 18.89%.
+Female passengers had a substantially higher observed survival rate.
+
+Survival by Passenger Class
+- First class: 62.96%.
+- Second class: 47.28%.
+- Third class: 24.24%.
+
+First-class passengers had the highest observed survival rate.
+Survival by Age Group
+Children had an observed survival rate of 57.97%, while senior passengers had the lowest rate at 22.73%.
+
+Survival by Ticket Fare
+Passengers in the very-high-fare category had a survival rate of 58.11%, compared with 19.73% in the low-fare category.
+Survival by Family Size
+Passengers travelling in families of 2–4 members generally had higher observed survival rates than passengers travelling alone or in larger families.
+
+8. Conclusion
+The exploratory analysis revealed several patterns in the Titanic passenger survival data.
+Gender and passenger class showed substantial differences in survival rates. Ticket fare and family size also displayed interesting relationships with survival outcomes.
+The findings suggest that passenger characteristics were associated with survival outcomes during the Titanic disaster.
+
+This project demonstrates the importance of data cleaning, exploratory data analysis, statistical summaries, and visualization in extracting useful insights from raw datasets.
+The results are descriptive and do not establish causation.
+
+9. Limitations
+- Some original variables contained substantial missing data.
+- The Cabin column was excluded due to its high proportion of missing values.
+- Some age and family-size categories contained relatively few passengers.
+- The analysis identifies associations rather than causal relationships.
+- The dataset represents a historical passenger sample and may not capture every factor that influenced survival.
+
+10. Repository Contents
+The project repository contains:
+- `Titanic_EDA.ipynb` – Jupyter Notebook containing the complete analysis.
+- `README.md` – Project documentation.
+
+11. Author
+Data Science Internship – Task 02
+
+12. Acknowledgement
+This project was completed as part of a Data Science internship task focused on data cleaning and exploratory data analysis.
